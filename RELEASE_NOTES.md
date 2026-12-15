@@ -1,8 +1,8 @@
-What's new in 2.14.23
+What's new in 2.14.24
 
-- "SFW only" in Browse now opens complete. Brand new mods are checked before the list shows, so switching between SFW and NSFW no longer makes more safe mods pop in each time.
-- ProxyLaunch remembers the mods it has already checked, even after you close it, so it doesn't start over every time you open it.
-- When new mods finish being checked, Browse updates the cards in place instead of reloading the whole page.
-- XXMI hasn't published Severian or Phoenix yet, so ProxyLaunch uses its own character data for them for now. A later update will switch them to XXMI's.
+- Updated to Zenless Zone Zero 3.4 (The Finality of the Day, launched December 2).
+- Added Sunbringer, the S-Rank Armorer from 3.4's Signal Search banner.
+- Added Robin, the free Honkai: Star Rail collab agent, and Kafka, who arrives in the second half of 3.4.
+- The three are recognized by their names for now. Mods for them will match by hash once XXMI publishes their data, and ProxyLaunch will switch over in a later update.
 
 Requires XXMI Launcher with ZZMI set up. Questions or bugs? Reach out on Discord: ghxty

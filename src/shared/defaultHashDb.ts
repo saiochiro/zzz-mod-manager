@@ -43,10 +43,10 @@ function makeAgentPortraitSvg(
 
 export const DEFAULT_HASH_DB: HashDatabase = {
   schema_version: '3.3',
-  game_patch: 'ZZZ 3.3 // ZZMI ASSETS HASHES // PHOENIX + SEVERIAN ADDED',
-  last_synced: '2026-11-15T00:00:00Z',
+  game_patch: 'ZZZ 3.4 // ZZMI ASSETS HASHES // SUNBRINGER, ROBIN, KAFKA ADDED',
+  last_synced: '2026-12-15T00:00:00Z',
   // Raise when built-in hashes change so installed apps refresh their stored copy.
-  builtin_revision: 3,
+  builtin_revision: 4,
   agents: {
     von_lycaon: {
       agent_id: 'von_lycaon',
@@ -972,6 +972,41 @@ export const DEFAULT_HASH_DB: HashDatabase = {
       current_hashes: {"position_vb":"","blend_vb":"cff0d638","texcoord_vb":"8b6c4fbd","ib":"1a786493"},
       legacy_hash_migrations: {},
       component_hashes: ["cff0d638","8b6c4fbd","5e5ca9a0","1a786493","804fffa7","b16bb167","65fdcbab","b12e74cc","0087bea2","09f672f0","6641252c","8ff324f1","d82ee988","68708848","2a6a2bc1","dfc9cd38","b8f29b7c","e05a094d","63552833","65e63a74","3cbd2e7c","5b11a7ca","05a2e40d","b95f6269","21d53f78","fe0d2d9b","7449d16f","425e096c","20b505f8","5374f505","117fd2d1","c1196eee"],
+    },
+    // 3.4 agents. Sunbringer launched with 3.4 (Signal Search, S-Rank Armorer, Genesis Flare).
+    // ZZMI has not published their hashes yet, so they are recognized by name until it does.
+    sunbringer: {
+      agent_id: 'sunbringer',
+      display_name: 'Sunbringer',
+      folder_name: 'Sunbringer',
+      faction: 'Unknown',
+      element: 'Fire',
+      accent_color: '#F59E0B',
+      portrait_svg: makeAgentPortraitSvg('SB', '#F59E0B', '#7C2D12', '☀️', 'SUN-01'),
+      current_hashes: {"position_vb":"","blend_vb":"","texcoord_vb":"","ib":""},
+      legacy_hash_migrations: {},
+    },
+    robin: {
+      agent_id: 'robin',
+      display_name: 'Robin',
+      folder_name: 'Robin',
+      faction: 'Unknown',
+      element: 'Ether',
+      accent_color: '#67E8F9',
+      portrait_svg: makeAgentPortraitSvg('RB', '#67E8F9', '#0E7490', '🎶', 'HSR-RB'),
+      current_hashes: {"position_vb":"","blend_vb":"","texcoord_vb":"","ib":""},
+      legacy_hash_migrations: {},
+    },
+    kafka: {
+      agent_id: 'kafka',
+      display_name: 'Kafka',
+      folder_name: 'Kafka',
+      faction: 'Unknown',
+      element: 'Electric',
+      accent_color: '#C084FC',
+      portrait_svg: makeAgentPortraitSvg('KF', '#C084FC', '#581C87', '🎭', 'HSR-KF'),
+      current_hashes: {"position_vb":"","blend_vb":"","texcoord_vb":"","ib":""},
+      legacy_hash_migrations: {},
     },
   },
 };
